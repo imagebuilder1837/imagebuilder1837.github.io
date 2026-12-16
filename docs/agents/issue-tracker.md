@@ -7,9 +7,7 @@ commands, including when working inside the theme submodule. For API calls,
 use the same explicit owner/repo path.
 
 Issues are read-only by default. A skill's instruction to publish a spec,
-ticket, triage result, or wayfinder map authorizes only that requested
-operation. Run issue triage when the user requests it or invokes a triage
-skill.
+ticket, or wayfinder map authorizes only that requested operation.
 
 When a skill says "publish to the issue tracker", create a GitHub issue.
 When it says "fetch the relevant ticket", read its body, labels, and comments.
