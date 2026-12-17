@@ -133,6 +133,9 @@ theme_config:
     name: CC BY 4.0
     url: https://creativecommons.org/licenses/by/4.0/
   code_copy: true
+  category_order:
+    bottom:
+      - 搬运
   menu:
     Home: /
     Archive: /archives/
