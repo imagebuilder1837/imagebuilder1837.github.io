@@ -70,8 +70,8 @@ mathjax:
 # order_by: Posts order. (Order by date descending by default)
 index_generator:
   path: ''
-  per_page: 12
-  order_by: -date
+  per_page: 15
+  order_by: -clover_activity
 
 # Keep these indexes complete independently of home/global pagination.
 archive_generator:
@@ -148,4 +148,5 @@ plugins:
 feed:
   type: atom
   path: atom.xml
-  limit: 20
+  limit: 15
+  order_by: -clover_activity
