@@ -25,12 +25,12 @@
     "hexo-front-matter": "^5.0.0",
     "hexo-util": "^4.0.0",
     "hexo-server": "^3.0.0",
-    "image-size": "^2.2.0",
+    "image-size": "^2.4.0",
     "parse5": "^8.1.1"
   },
   "devDependencies": {
     "hexo-cli": "^4.3.2",
-    "js-yaml": "^5.5.0"
+    "js-yaml": "^5.6.2"
   },
   "overrides": {
     "hexo-front-matter@^5.0.0": {
